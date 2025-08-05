@@ -1,0 +1,102 @@
+{
+  "name": "Glassdoor Clone - Job Search & Career Community",
+  "short_name": "Glassdoor",
+  "description": "Find jobs, company reviews, salaries, and interview questions from employees working at your dream companies.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0caa41",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-home.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Desktop homepage showing job search and company reviews"
+    },
+    {
+      "src": "/screenshots/mobile-home.png",
+      "sizes": "375x812",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Mobile homepage with responsive design"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Job Search",
+      "short_name": "Jobs",
+      "description": "Search for jobs and career opportunities",
+      "url": "/jobs",
+      "icons": [
+        {
+          "src": "/icons/job-search-96x96.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Company Reviews",
+      "short_name": "Reviews",
+      "description": "Browse company reviews and ratings",
+      "url": "/companies",
+      "icons": [
+        {
+          "src": "/icons/reviews-96x96.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Salary Insights",
+      "short_name": "Salaries",
+      "description": "Compare salaries and compensation data",
+      "url": "/salaries",
+      "icons": [
+        {
+          "src": "/icons/salary-96x96.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}
