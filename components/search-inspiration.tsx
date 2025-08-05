@@ -3,16 +3,7 @@
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import {
-  Briefcase,
-  Code,
-  Users,
-  TrendingUp,
-  Heart,
-  Calculator,
-  Megaphone,
-  Wrench
-} from "lucide-react";
+import { Briefcase, Code, TrendingUp, Heart } from "lucide-react";
 
 const jobCategories = [
   {
@@ -23,8 +14,8 @@ const jobCategories = [
       "Customer service work from home jobs",
       "Copywriter work from home jobs",
       "Project manager work from home jobs",
-      "Accountant work from home jobs"
-    ]
+      "Accountant work from home jobs",
+    ],
   },
   {
     title: "Tech Jobs",
@@ -34,8 +25,8 @@ const jobCategories = [
       "Data scientist jobs",
       "Product manager jobs",
       "UX designer jobs",
-      "DevOps engineer jobs"
-    ]
+      "DevOps engineer jobs",
+    ],
   },
   {
     title: "Popular Companies",
@@ -45,8 +36,8 @@ const jobCategories = [
       "Microsoft jobs",
       "Amazon jobs",
       "Apple jobs",
-      "Meta jobs"
-    ]
+      "Meta jobs",
+    ],
   },
   {
     title: "Healthcare Jobs",
@@ -56,9 +47,9 @@ const jobCategories = [
       "Medical assistant jobs",
       "Pharmacist jobs",
       "Physical therapist jobs",
-      "Healthcare administrator jobs"
-    ]
-  }
+      "Healthcare administrator jobs",
+    ],
+  },
 ];
 
 const salaryRanges = [
@@ -77,7 +68,8 @@ export default function SearchInspiration() {
             Start your search
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Need some inspiration? See what millions of people are looking for on Glassdoor today.
+            Need some inspiration? See what millions of people are looking for
+            on Glassdoor today.
           </p>
         </div>
 
@@ -154,7 +146,7 @@ export default function SearchInspiration() {
                 "Immediate start",
                 "Contract work",
                 "Full-time jobs",
-                "Internships"
+                "Internships",
               ].map((tag, index) => (
                 <Badge
                   key={index}
