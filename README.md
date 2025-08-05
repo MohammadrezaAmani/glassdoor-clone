@@ -62,8 +62,8 @@ A fully functional, beautiful clone of Glassdoor's landing page built with moder
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/MohammadrezaAmani/glassdoor.git
-cd glassdoor
+git clone https://github.com/MohammadrezaAmani/glassdoor-clone.git
+cd glassdoor-clone
 ```
 
 2. **Install dependencies**

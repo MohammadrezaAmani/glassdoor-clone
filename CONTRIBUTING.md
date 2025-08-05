@@ -37,7 +37,7 @@ Before contributing, make sure you have:
 
 3. **Add upstream remote**
    ```bash
-   git remote add upstream https://github.com/MohammadrezaAmani/glassdoor.git
+   git remote add upstream https://github.com/MohammadrezaAmani/glassdoor-clone.git
    ```
 
 4. **Install dependencies**
